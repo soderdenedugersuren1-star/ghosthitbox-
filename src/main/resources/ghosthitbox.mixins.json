@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "fox.ghosthitbox.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "RaycastContextMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
