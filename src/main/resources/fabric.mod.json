@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "ghosthitbox",
+  "version": "${version}",
+  "name": "Ghost Hitbox",
+  "description": "Crosshair ignores selected plant/web/snow blocks. Right Shift opens the ClickGUI.",
+  "authors": ["Fox"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["fox.ghosthitbox.GhostHitboxClient"]
+  },
+  "mixins": ["ghosthitbox.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
